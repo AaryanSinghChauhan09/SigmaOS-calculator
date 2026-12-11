@@ -1,0 +1,4 @@
+[component]
+name="SigmaOS-calculator"
+tier=1
+language="rust"
