@@ -1,6 +1,6 @@
 ---
 name: sigmaos-calculator-maintenance
-description: Maintain SigmaOS-calculator (system): Maintain SigmaOS-calculator implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-calculator (system): Maintain SigmaOS-calculator implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-calculator Maintenance & Parity Skill
