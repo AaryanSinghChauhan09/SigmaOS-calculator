@@ -1,4 +1,4 @@
-# AGENTS
+# AGENTS.md — SigmaOS-calculator
 No unsafe. GPL-3.0-or-later. SigmaOS identity. AAA tests. No secrets.
 
 ## Repository Skill
