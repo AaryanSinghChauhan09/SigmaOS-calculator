@@ -1,6 +1,6 @@
 # SigmaOS-calculator Component Wiki
 
-SigmaOS SigmaOS-calculator component
+Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Overview
 
