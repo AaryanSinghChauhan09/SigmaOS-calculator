@@ -4,6 +4,10 @@ description = "Calculator utility for SigmaOS — currently a minimal scaffold; 
 tier=1
 language="rust"
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"
