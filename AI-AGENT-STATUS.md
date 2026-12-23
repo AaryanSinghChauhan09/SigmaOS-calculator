@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~463 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync skill contract table with COMPONENT.toml provides/depends_on (2026-12-23)
-- **Working tree:** 5 uncommitted change(s)
+- **Last commit:** docs(readme): replace placeholder See-Also tails with registry descriptions (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
