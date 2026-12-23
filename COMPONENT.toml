@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-calculator"
 description = "Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
