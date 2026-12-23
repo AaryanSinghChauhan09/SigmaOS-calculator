@@ -1,13 +1,14 @@
 [component]
 name="SigmaOS-calculator"
-description = "Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description = "Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants"
 tier=1
 language="rust"
 
 [contract]
-provides = []
+provides = ["sigmaos-calculator"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "cargo test"
+status = "Implemented"
+test_evidence = "6 AAA unit tests (precedence, right-assoc power, unary, functions/constants, fail-fast errors, output formatting); cargo clippy -D warnings clean; cargo fmt clean"
+next_milestone = "Interactive REPL polish (history, %/ans variables), deg/rad modes, expr persistence"

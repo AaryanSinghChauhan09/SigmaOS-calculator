@@ -1,14 +1,19 @@
 # SigmaOS-calculator
 
-- **Description:** Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
-- **Tests:** none detected
+- **Description:** Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~463 non-empty LOC
+- **Tests:** inline/unit tests detected
+- **Provides:** `sigmaos-calculator`
 - **Depends on:** `SigmaOS-system`
+
+## Next milestone
+
+Interactive REPL polish (history, %/ans variables), deg/rad modes, expr persistence
 
 ## Test evidence
 
-cargo test
+6 AAA unit tests (precedence, right-assoc power, unary, functions/constants, fail-fast errors, output formatting); cargo clippy -D warnings clean; cargo fmt clean
 
 ## Quick start
 
@@ -20,7 +25,8 @@ cargo run --release --
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: Interactive REPL polish (history, %/ans variables), deg/rad modes, expr persistence
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test

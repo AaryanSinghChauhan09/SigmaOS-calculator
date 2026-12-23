@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-calculator
-- **Description:** Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants
+- **Implementation:** Rust — 1 source file(s), ~463 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** docs: sync skill contract table with COMPONENT.toml provides/depends_on (2026-12-23)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
@@ -20,14 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** —
+- **Provides:** sigmaos-calculator
 - **Depends on:** SigmaOS-system
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Interactive REPL polish (history, %/ans variables), deg/rad modes, expr persistence
+- **Test evidence:** 6 AAA unit tests (precedence, right-assoc power, unary, functions/constants, fail-fast errors, output formatting); cargo clippy -D warnings clean; cargo fmt clean
+- Declared next milestone: Interactive REPL polish (history, %/ans variables), deg/rad modes, expr persistence
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
