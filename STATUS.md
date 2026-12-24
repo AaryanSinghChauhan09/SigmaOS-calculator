@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- **Description:** Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants
 - **Category / Domain:** `system` (CLI Utilities, Coreutils, Developer Tools & Libraries)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes

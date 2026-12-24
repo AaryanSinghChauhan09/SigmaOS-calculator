@@ -2,7 +2,7 @@
 
 Welcome to the SigmaOS-calculator documentation.
 
-Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity.
+Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants.
 
 ## Pages
 
